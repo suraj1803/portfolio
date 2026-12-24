@@ -16,9 +16,12 @@ export interface Project {
   highlights: string[];
   stack: string[];
   links: ProjectLink[];
-  /** Visual motif or cover image for featured spotlight preview card */
+  /** Visual motif or cover image for project icon */
   motif?: "waveform" | "grid" | "bars";
   image?: string;
+  previewImage?: string;
+  previewLabel?: string;
+  previewHref?: string;
   metric?: string;
 }
 
@@ -59,6 +62,9 @@ export const PROJECTS: Project[] = [
     ],
     motif: "grid",
     image: "/images/projects/mdapp.jpg",
+    previewImage: "/images/mdapp-demo.gif",
+    previewLabel: "Demo & write-up",
+    previewHref: "/writing/how-i-built-quillmark",
     metric: "Electron · SQLite",
   },
   {
