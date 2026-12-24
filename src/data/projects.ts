@@ -30,38 +30,8 @@ export const PROJECT_CATEGORIES: ProjectCategory[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: "hyperdm",
-    title: "HyperDM",
-    year: "2026",
-    category: "Systems",
-    featured: true,
-    summary:
-      "High-speed cross-platform desktop download manager inspired by IDM, featuring a Rust work-stealing segmentation engine, Tauri v2 UI, and Manifest V3 browser extension.",
-    highlights: [
-      "IDM-style dynamic file segmentation with up to 16 HTTP/1.1 connections and on-the-fly work-stealing to eliminate slow-tail stalls.",
-      "Zero-copy positioned disk I/O (write_all_at / seek_write) writing directly to exact byte offsets without post-download concatenation.",
-      "Loopback HTTP bridge (127.0.0.1) for Chrome/Firefox download interception, system tray controls, and built-in yt-dlp + ffmpeg remuxing.",
-    ],
-    stack: ["Rust", "Tauri v2", "TypeScript", "React", "Manifest V3"],
-    links: [
-      {
-        label: "GitHub",
-        href: "https://github.com/suraj1803/HyperDm",
-        type: "github",
-      },
-      {
-        label: "Releases",
-        href: "https://github.com/suraj1803/HyperDm/releases",
-        type: "live",
-      },
-    ],
-    motif: "waveform",
-    image: "/images/projects/hyperdm.jpg",
-    metric: "16x TCP · Rust",
-  },
-  {
-    id: "mdapp",
-    title: "mdapp",
+    id: "quillmark",
+    title: "QuillMark",
     year: "2026",
     category: "Full-Stack",
     featured: true,
@@ -69,7 +39,7 @@ export const PROJECTS: Project[] = [
       "Inkdrop-inspired local-first Markdown note-taking desktop application built with Electron, React 19, CodeMirror 6, and an embedded SQLite database.",
     highlights: [
       "Local-first persistence backed by SQLite in the Electron main process with automated database unit tests.",
-      "CodeMirror 6 Markdown editor paired with live GitHub-Flavored Markdown preview and syntax highlighting.",
+      "CodeMirror 6 Markdown editor with Vim mode, smart list continuation, and live GitHub-Flavored Markdown preview.",
       "Built with Electron-Vite, TypeScript, React 19, and Tailwind CSS v4 for fast, distraction-free writing.",
     ],
     stack: [
@@ -127,5 +97,35 @@ export const PROJECTS: Project[] = [
     motif: "bars",
     image: "/images/projects/myfitness.jpg",
     metric: "Express · MongoDB",
+  },
+  {
+    id: "hyperdm",
+    title: "HyperDM",
+    year: "2026",
+    category: "Systems",
+    featured: true,
+    summary:
+      "High-speed cross-platform desktop download manager inspired by IDM, featuring a Rust work-stealing segmentation engine, Tauri v2 UI, and Manifest V3 browser extension.",
+    highlights: [
+      "IDM-style dynamic file segmentation with up to 16 HTTP/1.1 connections and on-the-fly work-stealing to eliminate slow-tail stalls.",
+      "Zero-copy positioned disk I/O (write_all_at / seek_write) writing directly to exact byte offsets without post-download concatenation.",
+      "Loopback HTTP bridge (127.0.0.1) for Chrome/Firefox download interception, system tray controls, and built-in yt-dlp + ffmpeg remuxing.",
+    ],
+    stack: ["Rust", "Tauri v2", "TypeScript", "React", "Manifest V3"],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/suraj1803/HyperDm",
+        type: "github",
+      },
+      {
+        label: "Releases",
+        href: "https://github.com/suraj1803/HyperDm/releases",
+        type: "live",
+      },
+    ],
+    motif: "waveform",
+    image: "/images/projects/hyperdm.jpg",
+    metric: "16x TCP · Rust",
   },
 ];
