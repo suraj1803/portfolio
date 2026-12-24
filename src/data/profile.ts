@@ -19,6 +19,8 @@ export const PROFILE = {
   status: "Open to full-stack & backend roles",
   email: "surajbiswas182003@gmail.com",
   siteUrl: "https://bsuraj.xyz",
+  resumeUrl:
+    "https://drive.google.com/file/d/1mKtEhsZgISNeZf5D5U_QxyPcVjxpAdr3/view?usp=drive_link",
   socials: [
     {
       label: "GitHub",

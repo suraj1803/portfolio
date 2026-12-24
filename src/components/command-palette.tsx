@@ -184,6 +184,18 @@ export function CommandPalette({ posts }: { posts: PostMeta[] }) {
         onSelect: copyEmail,
       },
       {
+        id: "action-resume",
+        group: "Actions",
+        label: "Open Resume",
+        hint: "Google Drive",
+        keywords: "resume cv pdf experience hire",
+        icon: <FileText className="h-3.5 w-3.5" />,
+        onSelect: () => {
+          window.open(PROFILE.resumeUrl, "_blank", "noopener,noreferrer");
+          setOpen(false);
+        },
+      },
+      {
         id: "action-rss",
         group: "Actions",
         label: "Open RSS Feed",

@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ArrowUpRight, Check, Copy, Mail } from "lucide-react";
+import { ArrowUpRight, Check, Copy, FileText, Mail } from "lucide-react";
 import { toast } from "sonner";
 import { GUTTER, SectionFrame, SectionHeader } from "@/components/frame";
 import { PROFILE } from "@/data/profile";
@@ -29,9 +29,9 @@ export function ContactSection() {
       />
 
       <div
-        className={`flex flex-col gap-8 py-10 md:flex-row md:items-end md:justify-between sm:py-12 ${GUTTER}`}
+        className={`flex flex-col gap-6 py-10 sm:py-12 ${GUTTER}`}
       >
-        <div className="max-w-[420px]">
+        <div className="max-w-[540px]">
           <h3 className="text-[1.75rem] font-semibold leading-tight tracking-[-0.03em] text-[var(--text)]">
             Building something interesting?{" "}
             <em className="font-serif text-[1.08em] font-normal italic tracking-normal text-[var(--accent)]">
@@ -43,7 +43,7 @@ export function ContactSection() {
           </p>
         </div>
 
-        <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row sm:items-center">
+        <div className="flex flex-wrap items-center gap-2.5">
           <a
             href={`mailto:${PROFILE.email}`}
             className="inline-flex h-10 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[var(--accent)] px-4 text-sm font-medium text-[#0e0e0d] transition-opacity hover:opacity-90"
@@ -65,6 +65,17 @@ export function ContactSection() {
             )}
             <span>{copied ? "Copied!" : PROFILE.email}</span>
           </button>
+
+          <a
+            href={PROFILE.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-10 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-4 text-sm font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--accent)]"
+          >
+            <FileText className="h-4 w-4 shrink-0" />
+            <span>Resume</span>
+            <ArrowUpRight className="h-3.5 w-3.5 shrink-0 opacity-70" />
+          </a>
         </div>
       </div>
     </SectionFrame>

@@ -29,6 +29,14 @@ export function Footer() {
         </p>
 
         <div className="flex items-center gap-5 font-mono text-xs text-[var(--text-muted)]">
+          <a
+            href={PROFILE.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-[var(--accent)]"
+          >
+            Resume
+          </a>
           {PROFILE.socials.map((s) => (
             <a
               key={s.key}

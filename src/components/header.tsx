@@ -4,7 +4,7 @@ import * as React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTheme } from "next-themes";
-import { Moon, Search, Sun } from "lucide-react";
+import { ArrowUpRight, Moon, Search, Sun } from "lucide-react";
 import { PROFILE } from "@/data/profile";
 import { openCommandPalette } from "@/components/command-palette";
 
@@ -103,6 +103,15 @@ export function Header() {
                 </Link>
               );
             })}
+            <a
+              href={PROFILE.resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 rounded-md px-3 py-1.5 text-sm text-[var(--text-muted)] transition-colors hover:text-[var(--accent)]"
+            >
+              <span>Resume</span>
+              <ArrowUpRight className="h-3.5 w-3.5 opacity-70" />
+            </a>
           </nav>
 
           {/* Command Palette Trigger */}
