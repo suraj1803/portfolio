@@ -18,7 +18,7 @@ export const PROFILE = {
   timezone: "IST (UTC+5:30)",
   status: "Open to full-stack & backend roles",
   email: "surajbiswas182003@gmail.com",
-  siteUrl: "https://suraj.dev",
+  siteUrl: "https://bsuraj.xyz",
   socials: [
     {
       label: "GitHub",
