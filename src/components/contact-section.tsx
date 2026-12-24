@@ -3,7 +3,7 @@
 import * as React from "react";
 import { ArrowUpRight, Check, Copy, Mail } from "lucide-react";
 import { toast } from "sonner";
-import { SectionFrame, SectionHeader } from "@/components/frame";
+import { GUTTER, SectionFrame, SectionHeader } from "@/components/frame";
 import { PROFILE } from "@/data/profile";
 
 export function ContactSection() {
@@ -28,43 +28,42 @@ export function ContactSection() {
         subtitle="Open to full-stack & backend roles, interesting systems problems, or just a good engineering chat."
       />
 
-      <div className="flex flex-col justify-between gap-6 px-6 py-8 sm:flex-row sm:items-center sm:px-9 sm:py-10">
-        <div>
-          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--accent)]">
-            Direct Email
-          </p>
-          <h3 className="mt-2 font-serif text-2xl leading-snug text-[var(--text)] sm:text-[1.75rem]">
+      <div
+        className={`flex flex-col gap-8 py-10 md:flex-row md:items-end md:justify-between sm:py-12 ${GUTTER}`}
+      >
+        <div className="max-w-[420px]">
+          <h3 className="text-[1.75rem] font-semibold leading-tight tracking-[-0.03em] text-[var(--text)]">
             Building something interesting?{" "}
-            <em className="italic text-[var(--text-secondary)]">
+            <em className="font-serif text-[1.08em] font-normal italic tracking-normal text-[var(--accent)]">
               Let&apos;s talk.
             </em>
           </h3>
-          <p className="mt-1.5 text-sm text-[var(--text-muted)]">
+          <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-muted)]">
             Email is the fastest way to reach me. I usually reply within a day.
           </p>
         </div>
 
-        <div className="flex shrink-0 flex-wrap items-center gap-2.5">
+        <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row sm:items-center">
           <a
             href={`mailto:${PROFILE.email}`}
-            className="inline-flex items-center gap-2 rounded-md border border-[var(--accent-border)] bg-[var(--accent-soft)] px-4 py-2.5 font-mono text-xs text-[var(--accent)] transition-opacity hover:opacity-85"
+            className="inline-flex h-10 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[var(--accent)] px-4 text-sm font-medium text-[#0e0e0d] transition-opacity hover:opacity-90"
           >
-            <Mail className="h-3.5 w-3.5" />
+            <Mail className="h-4 w-4 shrink-0" />
             <span>Send email</span>
-            <ArrowUpRight className="h-3.5 w-3.5" />
+            <ArrowUpRight className="h-4 w-4 shrink-0" />
           </a>
 
           <button
             type="button"
             onClick={handleCopyEmail}
-            className="inline-flex items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--surface)] px-4 py-2.5 font-mono text-xs text-[var(--text-secondary)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text)]"
+            className="inline-flex h-10 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[var(--border-strong)] bg-[var(--surface)] px-4 font-mono text-[13px] text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--text)]"
           >
             {copied ? (
-              <Check className="h-3.5 w-3.5 text-[var(--status-green)]" />
+              <Check className="h-4 w-4 text-[var(--status-green)]" />
             ) : (
-              <Copy className="h-3.5 w-3.5" />
+              <Copy className="h-4 w-4" />
             )}
-            <span>{copied ? "Copied" : PROFILE.email}</span>
+            <span>{copied ? "Copied!" : PROFILE.email}</span>
           </button>
         </div>
       </div>

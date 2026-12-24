@@ -21,7 +21,7 @@ function SignatureLogo() {
       viewBox="0 0 132 40"
       fill="none"
       aria-hidden="true"
-      className="h-8 w-auto text-[var(--text)] transition-colors group-hover:text-[var(--accent)]"
+      className="h-7 w-auto text-[var(--text)] transition-colors group-hover:text-[var(--accent)]"
     >
       {/* Flowing calligraphic "Suraj" signature */}
       <path
@@ -68,31 +68,35 @@ export function Header() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-[var(--border)] bg-[var(--bg)]/85 backdrop-blur-md">
-      <div className="mx-auto flex h-14 w-full max-w-[860px] items-center justify-between border-x border-[var(--border)] px-6 sm:px-9">
+    <header className="sticky top-0 z-40 w-full border-b border-[var(--border)] bg-[var(--bg)]/80 backdrop-blur-md">
+      <div className="mx-auto flex h-14 w-full max-w-[860px] items-center justify-between border-x border-[var(--border)] px-6 sm:px-10">
         {/* Handwritten Signature Logo */}
         <Link
           href="/"
           aria-label={`${PROFILE.name} — Home`}
-          className="group flex items-center py-1"
+          className="group -ml-1 flex items-center py-1"
         >
           <SignatureLogo />
         </Link>
 
         {/* Right Nav + Utilities */}
-        <div className="flex items-center gap-1 sm:gap-2">
-          <nav aria-label="Primary" className="mr-1 flex items-center gap-1 sm:mr-2 sm:gap-2">
+        <div className="flex items-center gap-2">
+          <nav
+            aria-label="Primary"
+            className="mr-2 hidden items-center gap-0.5 sm:flex"
+          >
             {NAV_LINKS.map((link) => {
-              const isWriting =
+              const isActive =
                 link.href === "/writing" && pathname.startsWith("/writing");
               return (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`rounded-md px-2.5 py-1.5 font-mono text-xs transition-colors ${
-                    isWriting
-                      ? "bg-[var(--accent-soft)] text-[var(--accent)]"
-                      : "text-[var(--text-muted)] hover:bg-[var(--surface-hover)] hover:text-[var(--text)]"
+                  aria-current={isActive ? "page" : undefined}
+                  className={`rounded-md px-3 py-1.5 text-sm transition-colors ${
+                    isActive
+                      ? "text-[var(--text)]"
+                      : "text-[var(--text-muted)] hover:text-[var(--text)]"
                   }`}
                 >
                   {link.label}
@@ -101,21 +105,16 @@ export function Header() {
             })}
           </nav>
 
-          <span
-            aria-hidden="true"
-            className="h-4 w-[1px] bg-[var(--border)]"
-          />
-
           {/* Command Palette Trigger */}
           <button
             type="button"
             onClick={openCommandPalette}
             aria-label="Open command palette"
-            className="ml-1 flex items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 text-xs text-[var(--text-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text)]"
+            className="flex h-8 items-center gap-2 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 text-[13px] text-[var(--text-muted)] transition-colors hover:border-[var(--border-strong)] hover:text-[var(--text)]"
           >
             <Search className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Search</span>
-            <kbd className="rounded border border-[var(--border)] bg-[var(--bg-subtle)] px-1 py-0.5 font-mono text-[10px] leading-none text-[var(--text-muted)]">
+            <span className="hidden md:inline">Search</span>
+            <kbd className="hidden rounded border border-[var(--border)] bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[11px] leading-none text-[var(--text-muted)] sm:inline">
               ⌘K
             </kbd>
           </button>
@@ -131,12 +130,12 @@ export function Header() {
           >
             {mounted ? (
               resolvedTheme === "dark" ? (
-                <Sun className="h-3.5 w-3.5" />
+                <Sun className="h-4 w-4" />
               ) : (
-                <Moon className="h-3.5 w-3.5" />
+                <Moon className="h-4 w-4" />
               )
             ) : (
-              <span className="h-3.5 w-3.5" />
+              <span className="h-4 w-4" />
             )}
           </button>
         </div>

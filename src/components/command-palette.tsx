@@ -322,7 +322,7 @@ export function CommandPalette({ posts }: { posts: PostMeta[] }) {
 
               return (
                 <div key={group} className="mb-2 last:mb-0">
-                  <div className="px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--text-muted)]">
+                  <div className="px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-[var(--text-muted)]">
                     {group}
                   </div>
                   <div className="space-y-0.5">
@@ -356,7 +356,7 @@ export function CommandPalette({ posts }: { posts: PostMeta[] }) {
                             <span className="truncate">{item.label}</span>
                           </span>
                           {item.hint && (
-                            <span className="shrink-0 font-mono text-[11px] text-[var(--text-muted)]">
+                            <span className="shrink-0 font-mono text-xs text-[var(--text-muted)]">
                               {item.hint}
                             </span>
                           )}
@@ -371,7 +371,7 @@ export function CommandPalette({ posts }: { posts: PostMeta[] }) {
         </div>
 
         {/* Footer hints */}
-        <div className="flex items-center justify-between border-t border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-2 font-mono text-[11px] text-[var(--text-muted)]">
+        <div className="flex items-center justify-between border-t border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-2.5 font-mono text-xs text-[var(--text-muted)]">
           <div className="flex items-center gap-3">
             <span>↑↓ navigate</span>
             <span>↵ select</span>

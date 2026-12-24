@@ -40,12 +40,12 @@ export function ArticleActions({ title, rawMarkdown }: ArticleActionsProps) {
       <button
         type="button"
         onClick={handleShare}
-        className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 font-mono text-[11px] text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--text)]"
+        className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] h-8 px-3 text-[13px] text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--text)]"
       >
         {copiedLink ? (
-          <Check className="h-3 w-3 text-[var(--status-green)]" />
+          <Check className="h-3.5 w-3.5 text-[var(--status-green)]" />
         ) : (
-          <Link2 className="h-3 w-3" />
+          <Link2 className="h-3.5 w-3.5" />
         )}
         <span>Share</span>
       </button>
@@ -53,14 +53,14 @@ export function ArticleActions({ title, rawMarkdown }: ArticleActionsProps) {
       <button
         type="button"
         onClick={handleCopyMarkdown}
-        className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 font-mono text-[11px] text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--text)]"
+        className="inline-flex items-center gap-1.5 rounded-md border border-[var(--border)] bg-[var(--surface)] h-8 px-3 text-[13px] text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-border)] hover:text-[var(--text)]"
       >
         {copiedMd ? (
-          <Check className="h-3 w-3 text-[var(--status-green)]" />
+          <Check className="h-3.5 w-3.5 text-[var(--status-green)]" />
         ) : (
-          <Copy className="h-3 w-3" />
+          <Copy className="h-3.5 w-3.5" />
         )}
-        <span>Copy MD</span>
+        <span>Copy Markdown</span>
       </button>
     </div>
   );

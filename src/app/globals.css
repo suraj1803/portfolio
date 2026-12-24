@@ -2,8 +2,8 @@
 
 @theme inline {
   --font-serif: var(--font-instrument-serif), Georgia, serif;
-  --font-sans: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-sans: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 :root {
@@ -56,6 +56,9 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -114,32 +117,38 @@ body {
 /* Editorial article prose */
 .editorial-prose {
   color: var(--text-secondary);
-  font-size: 1.03rem;
-  line-height: 1.8;
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+
+.editorial-prose > :first-child {
+  margin-top: 0;
 }
 
 .editorial-prose h2 {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   color: var(--text);
-  font-size: 1.85rem;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-  margin-top: 2.75rem;
-  margin-bottom: 0.9rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
 }
 
 .editorial-prose h3 {
   font-family: var(--font-sans);
   color: var(--text);
-  font-size: 1.15rem;
+  font-size: 1.125rem;
   font-weight: 600;
-  margin-top: 2rem;
-  margin-bottom: 0.6rem;
+  letter-spacing: -0.015em;
+  margin-top: 2.25rem;
+  margin-bottom: 0.75rem;
 }
 
 .editorial-prose p {
-  margin-top: 1.1rem;
-  margin-bottom: 1.1rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
 }
 
 .editorial-prose strong {
@@ -174,7 +183,8 @@ body {
 }
 
 .editorial-prose li {
-  margin: 0.45rem 0;
+  margin: 0.5rem 0;
+  padding-left: 0.25rem;
 }
 
 .editorial-prose li::marker {
@@ -193,14 +203,14 @@ body {
 .editorial-prose hr {
   border: none;
   border-top: 1px solid var(--border);
-  margin: 2.25rem 0;
+  margin: 3rem 0;
 }
 
 .editorial-prose img {
   display: block;
   width: 100%;
   height: auto;
-  margin: 1.85rem 0;
+  margin: 2rem 0;
   border-radius: 0.6rem;
   border: 1px solid var(--border-strong);
   background: var(--surface);
@@ -208,7 +218,7 @@ body {
 
 .editorial-prose :not(pre) > code {
   font-family: var(--font-mono);
-  font-size: 0.85em;
+  font-size: 0.86em;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
   color: var(--text);
@@ -224,8 +234,8 @@ body {
   background-color: var(--code-bg) !important;
   overflow-x: auto;
   font-family: var(--font-mono);
-  font-size: 0.84rem;
-  line-height: 1.65;
+  font-size: 13.5px;
+  line-height: 1.7;
 }
 
 .editorial-prose pre code {

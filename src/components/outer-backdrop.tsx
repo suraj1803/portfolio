@@ -35,7 +35,7 @@ export function OuterBackdrop() {
       <div className="fixed top-1/2 left-6 hidden -translate-y-1/2 xl:flex xl:flex-col xl:items-center xl:gap-4">
         <span className="h-10 w-[1px] bg-[var(--border-strong)]" />
         <span
-          className="font-mono text-[10px] uppercase tracking-[0.22em] text-[var(--text-muted)] opacity-55"
+          className="font-mono text-[11px] uppercase tracking-[0.2em] text-[var(--text-muted)] opacity-55"
           style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
         >
           {PROFILE.name} · 23.4°N 88.5°E

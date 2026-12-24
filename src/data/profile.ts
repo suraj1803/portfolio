@@ -11,7 +11,7 @@ export const PROFILE = {
   monogram: "S.",
   role: "Full-Stack & Backend Engineer",
   headlineLead: "Building reliable",
-  headlineAccent: "backends & full-stack",
+  headlineAccent: "backends & full\u2011stack",
   headlineTail: "software.",
   bio: "Full-stack and backend engineer focused on fast APIs, concurrency & storage systems, and responsive desktop and web applications. I care about clean architecture, predictable performance, and software that feels effortless to use.",
   location: "West Bengal, India",
@@ -22,7 +22,7 @@ export const PROFILE = {
   socials: [
     {
       label: "GitHub",
-      handle: "github.com/suraj1803",
+      handle: "@suraj1803",
       href: "https://github.com/suraj1803",
       key: "github",
     },

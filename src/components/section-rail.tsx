@@ -47,7 +47,7 @@ export function SectionRail() {
             <a
               key={s.id}
               href={`#${s.id}`}
-              className={`group flex items-center gap-2 font-mono text-[11px] transition-colors ${
+              className={`group flex items-center gap-2 font-mono text-xs transition-colors ${
                 isCurrent
                   ? "text-[var(--accent)]"
                   : "text-[var(--text-muted)] hover:text-[var(--text)]"
