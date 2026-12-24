@@ -14,7 +14,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     >
       {children}
       <Toaster
-        position="bottom-right"
+        position="bottom-center"
         toastOptions={{
           style: {
             background: "var(--surface)",

@@ -3,14 +3,14 @@
 import * as React from "react";
 
 const SECTIONS = [
-  { id: "top", code: "00", label: "Intro" },
+  { id: "intro", code: "00", label: "Intro" },
   { id: "work", code: "01", label: "Work" },
   { id: "stack", code: "02", label: "Stack" },
   { id: "writing", code: "03", label: "Writing" },
 ];
 
 export function SectionRail() {
-  const [active, setActive] = React.useState("top");
+  const [active, setActive] = React.useState("intro");
 
   React.useEffect(() => {
     const elements = SECTIONS.map((s) => document.getElementById(s.id)).filter(

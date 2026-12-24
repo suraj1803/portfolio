@@ -21,7 +21,12 @@ export function Hero() {
   };
 
   return (
-    <SectionFrame noTopBorder showCrosshairs={false} className="overflow-hidden">
+    <SectionFrame
+      id="intro"
+      noTopBorder
+      showCrosshairs={false}
+      className="overflow-hidden"
+    >
       {/* Main Hero Canvas */}
       <div className="relative px-6 pt-12 pb-10 sm:px-9 sm:pt-16 sm:pb-12">
         {/* Subtle architectural dot matrix */}
