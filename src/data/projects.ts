@@ -16,8 +16,9 @@ export interface Project {
   highlights: string[];
   stack: string[];
   links: ProjectLink[];
-  /** Visual motif for featured spotlight preview card */
+  /** Visual motif or cover image for featured spotlight preview card */
   motif?: "waveform" | "grid" | "bars";
+  image?: string;
   metric?: string;
 }
 
@@ -55,6 +56,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     motif: "waveform",
+    image: "/images/projects/hyperdm.jpg",
     metric: "16x TCP · Rust",
   },
   {
@@ -86,6 +88,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     motif: "grid",
+    image: "/images/projects/mdapp.jpg",
     metric: "Electron · SQLite",
   },
   {
@@ -122,6 +125,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     motif: "bars",
+    image: "/images/projects/myfitness.jpg",
     metric: "Express · MongoDB",
   },
 ];

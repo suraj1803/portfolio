@@ -10,7 +10,39 @@ import {
   type ProjectCategory,
 } from "@/data/projects";
 
-function SpotlightVisual({ project }: { project: Project }) {
+function SpotlightVisual({
+  project,
+  wide = false,
+}: {
+  project: Project;
+  wide?: boolean;
+}) {
+  if (project.image) {
+    return (
+      <div
+        className={`relative w-full overflow-hidden border-b border-[var(--border)] bg-[#121210] ${
+          wide ? "h-48 sm:h-56" : "h-44 sm:h-48"
+        }`}
+      >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={project.image}
+          alt={`${project.title} project artwork`}
+          className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent"
+        />
+        {project.metric && (
+          <span className="absolute top-3 right-3 z-20 rounded border border-white/15 bg-[#121210]/85 px-2 py-0.5 font-mono text-[10px] text-[#e5894b] backdrop-blur-xs">
+            {project.metric}
+          </span>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="relative h-32 w-full overflow-hidden border-b border-[var(--border)] bg-[var(--bg-subtle)]">
       <div className="bg-dot-matrix absolute inset-0 opacity-80" />
@@ -253,7 +285,7 @@ export function ProjectsSection() {
                   idx < featured.length - 1 ? "border-b border-[var(--border)]" : ""
                 } ${!hasRowBelow && !isFullWidthTail ? "md:border-b-0" : ""}`}
               >
-              <SpotlightVisual project={project} />
+              <SpotlightVisual project={project} wide={isFullWidthTail} />
 
               <div className="flex flex-1 flex-col p-6 sm:p-7">
                 <div className="mb-2 flex items-center justify-between gap-2 font-mono text-[11px] text-[var(--text-muted)]">
