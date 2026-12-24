@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { label: "Work", href: "/#work" },
   { label: "Stack", href: "/#stack" },
   { label: "Writing", href: "/writing" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export function Header() {

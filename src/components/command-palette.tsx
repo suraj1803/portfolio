@@ -11,6 +11,7 @@ import {
   FileText,
   Home,
   Layers,
+  Mail,
   Moon,
   Rss,
   Search,
@@ -131,6 +132,18 @@ export function CommandPalette({ posts }: { posts: PostMeta[] }) {
         icon: <FileText className="h-3.5 w-3.5" />,
         onSelect: () => {
           router.push("/writing");
+          setOpen(false);
+        },
+      },
+      {
+        id: "nav-contact",
+        group: "Navigate",
+        label: "Get in Touch",
+        hint: "#contact",
+        keywords: "contact email reach out hire",
+        icon: <Mail className="h-3.5 w-3.5" />,
+        onSelect: () => {
+          router.push("/#contact");
           setOpen(false);
         },
       },

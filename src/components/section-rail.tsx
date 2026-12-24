@@ -7,6 +7,7 @@ const SECTIONS = [
   { id: "work", code: "01", label: "Work" },
   { id: "stack", code: "02", label: "Stack" },
   { id: "writing", code: "03", label: "Writing" },
+  { id: "contact", code: "04", label: "Contact" },
 ];
 
 export function SectionRail() {
