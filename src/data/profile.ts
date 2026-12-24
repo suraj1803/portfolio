@@ -17,7 +17,7 @@ export const PROFILE = {
   location: "West Bengal, India",
   timezone: "IST (UTC+5:30)",
   status: "Open to full-stack & backend roles",
-  email: "hello@suraj.dev",
+  email: "surajbiswas182003@gmail.com",
   siteUrl: "https://suraj.dev",
   socials: [
     {
@@ -28,14 +28,14 @@ export const PROFILE = {
     },
     {
       label: "X / Twitter",
-      handle: "@SurajBiswas1803",
-      href: "https://x.com/SurajBiswas1803",
+      handle: "@orionpaxxy",
+      href: "https://x.com/orionpaxxy",
       key: "x",
     },
     {
       label: "LinkedIn",
-      handle: "in/suraj1803",
-      href: "https://linkedin.com",
+      handle: "in/suraj-biswas",
+      href: "https://www.linkedin.com/in/suraj-biswas-922a13234/",
       key: "linkedin",
     },
   ] as SocialLink[],
