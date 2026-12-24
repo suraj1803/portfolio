@@ -22,7 +22,7 @@ export function Footer() {
 
   return (
     <footer className="w-full border-t border-[var(--border)]">
-      <div className="relative mx-auto flex w-full max-w-[860px] flex-col gap-4 border-x border-[var(--border)] px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-9">
+      <div className="relative mx-auto flex w-full max-w-[860px] flex-col gap-4 border-x border-[var(--border)] bg-[var(--bg)] px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-9">
         <span
           aria-hidden="true"
           className="pointer-events-none absolute -top-[9px] -left-[6px] select-none font-mono text-[12px] leading-none text-[var(--text-muted)] opacity-60"

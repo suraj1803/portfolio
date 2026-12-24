@@ -9,6 +9,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { CommandPalette } from "@/components/command-palette";
+import { OuterBackdrop } from "@/components/outer-backdrop";
 import { PROFILE } from "@/data/profile";
 import { getAllPosts } from "@/lib/posts";
 
@@ -69,7 +70,8 @@ export default function RootLayout({
     >
       <body id="top" className="min-h-screen antialiased">
         <ThemeProvider>
-          <div className="flex min-h-screen flex-col">
+          <OuterBackdrop />
+          <div className="relative z-10 flex min-h-screen flex-col">
             <Header />
             <main className="flex-1">{children}</main>
             <Footer />

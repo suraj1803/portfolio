@@ -20,6 +20,8 @@
   --accent-soft: rgba(184, 84, 26, 0.1);
   --accent-border: rgba(184, 84, 26, 0.28);
   --dot-color: rgba(24, 22, 19, 0.11);
+  --grid-line: rgba(24, 22, 19, 0.055);
+  --outer-glow: rgba(184, 84, 26, 0.075);
   --status-green: #059669;
   --code-bg: #f1eee7;
 }
@@ -38,6 +40,8 @@
   --accent-soft: rgba(229, 137, 75, 0.12);
   --accent-border: rgba(229, 137, 75, 0.32);
   --dot-color: rgba(244, 241, 234, 0.085);
+  --grid-line: rgba(244, 241, 234, 0.038);
+  --outer-glow: rgba(229, 137, 75, 0.085);
   --status-green: #34d399;
   --code-bg: #141412;
 }
@@ -66,6 +70,14 @@ body {
 .bg-dot-matrix {
   background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
   background-size: 20px 20px;
+}
+
+/* Outer margin drafting grid */
+.bg-drafting-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
 /* Subtle warm vignette mask over dot matrix */

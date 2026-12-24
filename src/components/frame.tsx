@@ -22,7 +22,7 @@ export function SectionFrame({
   return (
     <section
       id={id}
-      className={`relative mx-auto w-full max-w-[860px] border-x border-[var(--border)] ${
+      className={`relative mx-auto w-full max-w-[860px] border-x border-[var(--border)] bg-[var(--bg)] ${
         noTopBorder ? "" : "border-t"
       } ${className}`}
     >
