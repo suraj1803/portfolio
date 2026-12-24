@@ -59,7 +59,7 @@ export function getAllPosts(): PostMeta[] {
         slug,
         title: String(data.title ?? slug),
         date: String(data.date ?? "2026-01-01"),
-        summary: String(data.summary ?? ""),
+        summary: String(data.summary ?? data.description ?? ""),
         tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
         readingTime: estimateReadingTime(content),
         published: data.published !== false,

@@ -31,7 +31,7 @@ export default function WritingPage() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="mb-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[var(--accent)]">
-              Archive · {posts.length} essays
+              Archive · {posts.length} {posts.length === 1 ? "essay" : "essays"}
             </p>
             <h1 className="font-serif text-[2.5rem] leading-none tracking-[-0.015em] text-[var(--text)] sm:text-[3rem]">
               Writing
