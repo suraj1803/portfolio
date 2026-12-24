@@ -17,7 +17,7 @@ export interface Project {
   stack: string[];
   links: ProjectLink[];
   /** Visual motif for featured spotlight preview card */
-  motif?: "waveform" | "grid";
+  motif?: "waveform" | "grid" | "bars";
   metric?: string;
 }
 
@@ -87,5 +87,41 @@ export const PROJECTS: Project[] = [
     ],
     motif: "grid",
     metric: "Electron · SQLite",
+  },
+  {
+    id: "myfitness",
+    title: "MyFitness",
+    year: "2026",
+    category: "Full-Stack",
+    featured: true,
+    summary:
+      "Mobile-first workout and seven-day diet tracker with muscle-by-muscle weekly planning, server-side session & per-exercise rest timers, streak analytics, and a MongoDB RAG nutrition assistant.",
+    highlights: [
+      "Express + MongoDB backend with httpOnly JWT cookie auth, Zod validation, structured Pino logging, and Vitest + Supertest coverage.",
+      "React 18 + Vite + TypeScript frontend powered by TanStack Query, Recharts analytics, and mobile-first 360px layouts.",
+      "Built-in retrieval-grounded diet assistant using cosine similarity over MongoDB chunks with daily per-user rate limits.",
+    ],
+    stack: [
+      "TypeScript",
+      "React",
+      "Express",
+      "MongoDB",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/suraj1803/myfitness",
+        type: "github",
+      },
+      {
+        label: "Live App",
+        href: "https://myfitness-app-swart.vercel.app/workout",
+        type: "live",
+      },
+    ],
+    motif: "bars",
+    metric: "Express · MongoDB",
   },
 ];

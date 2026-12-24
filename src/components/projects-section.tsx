@@ -40,6 +40,44 @@ function SpotlightVisual({ project }: { project: Project }) {
           <circle cx="168" cy="48" r="3" fill="var(--accent)" />
           <circle cx="244" cy="64" r="3" fill="var(--accent)" />
         </svg>
+      ) : project.motif === "bars" ? (
+        <svg
+          viewBox="0 0 360 110"
+          fill="none"
+          aria-hidden="true"
+          className="relative z-10 h-full w-full"
+        >
+          <line
+            x1="28"
+            y1="88"
+            x2="332"
+            y2="88"
+            stroke="var(--border-strong)"
+            strokeWidth="1"
+          />
+          {[
+            { x: 42, h: 32, active: false },
+            { x: 84, h: 48, active: false },
+            { x: 126, h: 40, active: false },
+            { x: 168, h: 60, active: true },
+            { x: 210, h: 52, active: false },
+            { x: 252, h: 66, active: true },
+            { x: 294, h: 58, active: true },
+          ].map((bar) => (
+            <rect
+              key={bar.x}
+              x={bar.x}
+              y={88 - bar.h}
+              width="24"
+              height={bar.h}
+              rx="3"
+              fill={bar.active ? "var(--accent)" : "var(--surface)"}
+              fillOpacity={bar.active ? 0.85 : 1}
+              stroke={bar.active ? "var(--accent)" : "var(--border-strong)"}
+              strokeWidth="1"
+            />
+          ))}
+        </svg>
       ) : (
         <svg
           viewBox="0 0 360 110"
@@ -193,15 +231,28 @@ export function ProjectsSection() {
             featured.length > 1 ? "md:grid-cols-2" : ""
           }`}
         >
-          {featured.map((project, idx) => (
-            <article
-              key={project.id}
-              className={`group flex flex-col bg-[var(--bg)] transition-colors hover:bg-[var(--surface)] ${
-                idx === 0 && featured.length > 1
-                  ? "border-b border-[var(--border)] md:border-r md:border-b-0"
-                  : ""
-              }`}
-            >
+          {featured.map((project, idx) => {
+            const isFullWidthTail =
+              featured.length > 1 &&
+              featured.length % 2 === 1 &&
+              idx === featured.length - 1;
+            const isLeftCol = !isFullWidthTail && idx % 2 === 0;
+            const hasRowBelow =
+              idx < featured.length - (isFullWidthTail ? 1 : featured.length % 2 === 0 ? 2 : 1);
+
+            return (
+              <article
+                key={project.id}
+                className={`group flex flex-col bg-[var(--bg)] transition-colors hover:bg-[var(--surface)] ${
+                  isFullWidthTail ? "md:col-span-2" : ""
+                } ${
+                  isLeftCol && featured.length > 1
+                    ? "md:border-r md:border-[var(--border)]"
+                    : ""
+                } ${
+                  idx < featured.length - 1 ? "border-b border-[var(--border)]" : ""
+                } ${!hasRowBelow && !isFullWidthTail ? "md:border-b-0" : ""}`}
+              >
               <SpotlightVisual project={project} />
 
               <div className="flex flex-1 flex-col p-6 sm:p-7">
@@ -263,7 +314,8 @@ export function ProjectsSection() {
                 </div>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       )}
 
