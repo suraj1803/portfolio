@@ -36,15 +36,11 @@ export function Hero() {
         />
 
         <div className="relative z-10 animate-fade-up">
-          {/* Status + Location Row */}
-          <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-3 py-1 font-mono text-[11px] text-[var(--text-secondary)]">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--status-green)] opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--status-green)]" />
-              </span>
-              <span>{PROFILE.status}</span>
-            </div>
+          {/* Role + Location Row */}
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+            <p className="font-mono text-xs uppercase tracking-[0.14em] text-[var(--text-muted)]">
+              {PROFILE.name} — {PROFILE.role}
+            </p>
 
             <div className="inline-flex items-center gap-1.5 font-mono text-[11px] text-[var(--text-muted)]">
               <MapPin className="h-3 w-3 text-[var(--accent)]" />
@@ -55,9 +51,6 @@ export function Hero() {
           </div>
 
           {/* Editorial Serif Display Headline */}
-          <p className="mb-3 font-mono text-xs uppercase tracking-[0.14em] text-[var(--text-muted)]">
-            {PROFILE.name} — {PROFILE.role}
-          </p>
 
           <h1 className="max-w-2xl font-serif text-[2.75rem] leading-[1.06] tracking-[-0.015em] text-[var(--text)] sm:text-[3.75rem]">
             {PROFILE.headlineLead}{" "}
