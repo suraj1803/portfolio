@@ -156,7 +156,7 @@ export function ProjectsSection() {
       <SectionHeader
         index="01"
         title="Selected Work"
-        subtitle="Systems, developer tools, and interfaces built with care."
+        subtitle="Backend systems, desktop apps, and full-stack software built from scratch."
         rightSlot={
           <div
             role="tablist"
