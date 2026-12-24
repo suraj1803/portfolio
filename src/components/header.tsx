@@ -36,7 +36,7 @@ export function Header() {
             {PROFILE.monogram}
           </span>
           <span className="hidden font-mono text-xs tracking-tight text-[var(--text-muted)] transition-colors group-hover:text-[var(--text)] sm:inline">
-            {PROFILE.name.toLowerCase()}.studio
+            {PROFILE.name.split(" ")[0].toLowerCase()}.studio
           </span>
         </Link>
 

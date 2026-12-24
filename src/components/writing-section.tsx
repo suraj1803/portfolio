@@ -11,7 +11,7 @@ export function WritingSection({ posts }: { posts: PostMeta[] }) {
       <SectionHeader
         index="03"
         title="Writing"
-        subtitle="Field notes on systems, retrieval latency, and calm interfaces."
+        subtitle="Field notes on backend systems, concurrency, and full-stack craft."
         rightSlot={
           <Link
             href="/writing"
